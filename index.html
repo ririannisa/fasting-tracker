@@ -1,0 +1,101 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Fasting Tracker</title>
+
+<!-- Google Font -->
+<link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;600;700&display=swap" rel="stylesheet">
+
+<!-- Link CSS -->
+<link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+<header>🌸 My Fasting Journey</header>
+
+<div class="container">
+
+<div class="tabs">
+<button id="tab1Btn" class="active">🌙 Ramadhan & Qadha</button>
+<button id="tab2Btn">🎯 Puasa Sunnah</button>
+</div>
+
+<!-- TAB 1 -->
+<div id="tab1">
+
+<div class="card">
+<div class="dashboard">
+<div>
+<small>Hutang</small>
+<h2 id="hutang">0</h2>
+</div>
+<div>
+<small>Qadha</small>
+<h2 id="qadhaCount">0</h2>
+</div>
+<div>
+<small>Sisa</small>
+<h2 id="sisa">0</h2>
+</div>
+</div>
+
+<div class="progress">
+<div class="progress-fill" id="progressQadha"></div>
+</div>
+
+<div class="badge" id="lunasBadge"></div>
+</div>
+
+<div class="card">
+<h4>Ramadan (klik jika tidak puasa)</h4>
+<div class="grid" id="ramadanGrid"></div>
+</div>
+
+<div class="card">
+<h4>Qadha Puasa</h4>
+<div class="grid" id="qadhaGrid"></div>
+</div>
+
+</div>
+
+<!-- TAB 2 -->
+<div id="tab2" style="display:none;">
+
+<div class="card">
+<h4>Target Puasa Sunnah</h4>
+
+<div class="input-row">
+<input type="number" id="targetInput" placeholder="Set target">
+<button class="btn" onclick="setTarget()">Set</button>
+</div>
+
+<p>Target: <b id="targetText">0</b></p>
+<p>Sudah: <b id="doneText">0</b></p>
+
+<div class="progress">
+<div class="progress-fill" id="progressSunnah"></div>
+</div>
+
+<div class="badge" id="targetBadge"></div>
+
+<div class="grid" id="sunnahGrid"></div>
+
+<div class="pagination">
+<button class="small-btn" onclick="prevPage()">⬅</button>
+<button class="small-btn" onclick="nextPage()">➡</button>
+</div>
+
+</div>
+
+</div>
+
+</div>
+
+<!-- Link JS -->
+<script src="script.js"></script>
+
+</body>
+</html>
